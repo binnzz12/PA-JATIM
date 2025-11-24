@@ -1,0 +1,55 @@
+[
+  {
+    "name": "schedule",
+    "fields": [
+      {
+        "name": "title",
+        "type": "text",
+        "description": "Judul kegiatan",
+        "options": null
+      },
+      {
+        "name": "description",
+        "type": "text",
+        "description": "Deskripsi lengkap kegiatan",
+        "options": null
+      },
+      {
+        "name": "date",
+        "type": "text",
+        "description": "Tanggal kegiatan (YYYY-MM-DD)",
+        "options": null
+      },
+      {
+        "name": "startTime",
+        "type": "text",
+        "description": "Jam mulai (HH:MM)",
+        "options": null
+      },
+      {
+        "name": "endTime",
+        "type": "text",
+        "description": "Jam selesai (HH:MM)",
+        "options": null
+      },
+      {
+        "name": "location",
+        "type": "text",
+        "description": "Lokasi kegiatan",
+        "options": null
+      },
+      {
+        "name": "imageUrl",
+        "type": "text",
+        "description": "URL foto poster kegiatan",
+        "options": null
+      },
+      {
+        "name": "author",
+        "type": "text",
+        "description": "Pembuat jadwal",
+        "options": null
+      }
+    ]
+  }
+]

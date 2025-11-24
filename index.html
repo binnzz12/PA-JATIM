@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project Akhirat - Platform Berita & Portofolio</title>
+    <meta name="description" content="Project Akhirat adalah platform berita dan portofolio dengan tema futuristik">
+    <meta name="keywords" content="project akhirat, berita, portofolio, teknologi">
+    <meta property="og:title" content="Project Akhirat">
+    <meta property="og:description" content="Platform Berita & Portofolio Futuristik">
+    <meta name="twitter:title" content="Project Akhirat">
+    <meta name="twitter:description" content="Platform Berita & Portofolio Futuristik">
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-color: #00D9FF;
+            --secondary-color: #0A0E27;
+            --accent-color: #1E40AF;
+            --text-primary: #FFFFFF;
+            --text-secondary: #94A3B8;
+        }
+    }
+
+    @layer base {
+        body {
+            @apply bg-[var(--secondary-color)] text-[var(--text-primary)] font-sans;
+        }
+    }
+
+    @layer utilities {
+        .glow-text {
+            text-shadow: 0 0 20px var(--primary-color);
+        }
+        .neon-border {
+            box-shadow: 0 0 10px var(--primary-color), inset 0 0 10px rgba(0, 217, 255, 0.1);
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/NewsCard.js"></script>
+    <script type="text/babel" src="components/NewsSection.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
